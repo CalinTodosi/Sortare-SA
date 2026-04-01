@@ -1,0 +1,1 @@
+Acest program testeaza mai multi algoritmi de sortare. Datele sunt generate automat de program, iar utilizatorul alege cate elemente vrea, ce tip de date sa foloseasca si ce algoritm de sortare sa verifice. Programul masoara timpul de executie pentru fiecare sortare si poate salva rezultatele in fisierul output.txt
