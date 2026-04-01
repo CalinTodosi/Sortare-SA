@@ -1,0 +1,16 @@
+REZULTATE CURENTE
+=================
+Numar elemente folosite: 5000
+Tip date: Aleator
+
+Bubble Sort: 0.028 secunde
+Selection Sort: 0.018 secunde
+Insertion Sort: 0.014 secunde
+Quick Sort: 0 secunde
+Merge Sort: 0 secunde
+Radix Sort: 0 secunde
+
+Observatie:
+Quick Sort, Merge Sort si Radix Sort sunt in general mai rapide pe liste mari.
+Bubble Sort, Selection Sort si Insertion Sort sunt mai lente pe liste mari.
+
